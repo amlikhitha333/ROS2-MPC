@@ -5,6 +5,8 @@
 ### Model Predictive Control path tracking for TurtleBot3 Burger
 **Waypoints in. Smooth spline out. Nonlinear MPC does the driving.**
 
+[Demo](#-demo) · [Features](#-features) · [Build](#-build) · [Run](#-run) · [MPC details](#-mpc-details) · [Debug](#-debug-commands)
+
 ![ROS 2 Jazzy](https://img.shields.io/badge/ROS_2-JAZZY-C6FF00?style=for-the-badge&labelColor=0a0a0c)
 ![Gazebo Sim](https://img.shields.io/badge/GAZEBO-SIM-FF40A0?style=for-the-badge&labelColor=0a0a0c)
 ![TurtleBot3](https://img.shields.io/badge/TURTLEBOT3-BURGER-555?style=for-the-badge&labelColor=0a0a0c)
@@ -135,7 +137,7 @@ source install/setup.bash
 ```bash
 mkdir -p ~/ros2_ws/src
 cd ~/ros2_ws/src
-git clone https://github.com/Deepakk-06/ROS2-Model-Predictive-Control-.git mpc_nav
+git clone https://github.com/amlikhitha333/ROS2-MPC.git mpc_nav
 cd ~/ros2_ws
 source /opt/ros/jazzy/setup.bash
 rosdep install --from-paths src --ignore-src -r -y
@@ -272,3 +274,11 @@ ros2 topic pub /cmd_vel geometry_msgs/msg/TwistStamped \
 **Waypoints in. Smooth path out. Optimal control, 10 times a second.** 🎯
 
 </div>
+
+---
+
+## 🙌 Credits
+
+- Maintained by **A M Likhitha**, developed with **Deepak K**.
+- Replaces the pure-pursuit tracker from [smoothing-rpp](https://github.com/manojkarnekar/smoothing-rpp) by manojkarnekar with nonlinear MPC.
+- Built on ROS 2 Jazzy, Gazebo Sim and TurtleBot3 by ROBOTIS.
